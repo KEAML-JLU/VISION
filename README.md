@@ -33,3 +33,16 @@ Modify the experimental settings in main.py by adjusting the following parameter
 After setting the above parameters, run the following command in the terminal:
 
 `python main.py`
+
+# Citation
+If you find our work useful, please cite it.
+
+```
+@inproceedings{guan2026advancing,
+  title={Advancing Graph Few-Shot Learning via In-Context Learning},
+  author={Guan, Renchu and Wang, Yajun and Guo, Chunli and Cao, Bowen and Giunchiglia, Fausto and Pang, Wei and Liu, Yonghao and Feng, Xiaoyue},
+  booktitle={KDD},
+  year={2026}
+}
+```
+
